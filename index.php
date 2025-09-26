@@ -17,5 +17,7 @@
     <a href="post-form.php">Formulário com POST</a> <!-- precisamos criar esse arquivo -->
     <br>
     <a href="calcular-form.php"> Calculadora com POST</a>
+    <br>
+    <a href="numero-form.php"> Verificação do Número</a>
 </body>
 </html>
